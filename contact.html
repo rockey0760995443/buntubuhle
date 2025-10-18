@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BuntuBuhle Talent & Tech - Contact Us</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container header-content">
+            <div class="logo">
+                <img src="assets/logo.png" alt="BuntuBuhle Logo">
+                <span class="brand-name">BuntuBuhle</span>
+                <span class="brand-sub">Talent & Tech</span>
+            </div>
+            <nav class="main-nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="tech.html" class="nav-link">Tech Services</a>
+                <a href="recruitment.html" class="nav-link">Recruitment Services</a>
+                <a href="contact.html" class="nav-link active">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="content-section" id="contact">
+            <div class="container">
+                <h2>Contact Us</h2>
+                <div class="contact-form-wrap">
+                    <div class="contact-info">
+                        <p><strong>Cellphone Number:</strong> 0716176966</p>
+                        <p><strong>Email:</strong> <a href="mailto:buntubuhleva@gmail.com">buntubuhleva@gmail.com</a></p>
+                        <p><strong>Address:</strong> 694 Villa Clari Estates, Clarina Pretoria North</p>
+                    </div>
+
+                    <h3 style="margin-top: 2rem;">Send us a message</h3>
+                    <form id="contact-form" class="contact-form" onsubmit="sendMail(event)">
+                        <label for="name">Name</label>
+                        <input id="name" name="name" type="text" required>
+
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" required>
+
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+
+                        <button class="btn primary-btn" type="submit">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <p>&copy; 2025 BuntuBuhle Talent & Tech</p>
+                <p>694 Villa Clari Estates, Clarina Pretoria North</p>
+            </div>
+            <div class="footer-contact">
+                <p>Call: 0716176966</p>
+                <p>Email: <a href="mailto:buntubuhleva@gmail.com">buntubuhleva@gmail.com</a></p>
+            </div>
+            <div class="footer-social">
+                <a aria-label="Facebook" href="https://www.facebook.com/BuntubuhleTalentTech" target="_blank" class="social-icon">
+                    <img src="assets/facebook_icon.png" alt="Facebook">
+                </a>
+                <a aria-label="LinkedIn" href="https://www.linkedin.com/company/buntubuhle-talent-tech" target="_blank" class="social-icon">
+                    <img src="assets/linkedin_icon.png" alt="LinkedIn">
+                </a>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
